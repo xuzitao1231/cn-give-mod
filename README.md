@@ -2,6 +2,10 @@
 
 一个适用于 **Minecraft 1.20.1 Forge** 的客户端模组：按 `T` 打开聊天框，直接用中文说话就能执行指令——给物品、传送、改时间天气、切换模式等。
 
+- CurseForge：https://www.curseforge.com/minecraft/mc-mods/cn-give-ai
+- GitHub：https://github.com/xuzitao1231/cn-give-mod
+- 下载（1.1.3）：https://github.com/xuzitao1231/cn-give-mod/releases/download/v1.1.3/cn-give-mod-1.1.3-mc1.20.1-forge.jar
+
 ## 功能
 
 - **中文给物品（本地规则，无需联网）**
